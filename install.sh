@@ -76,6 +76,8 @@ copy "$shared/git/config" "$HOME/.config/git/config"
 copy "$shared/helix" "$HOME/.config/helix"
 copy "$shared/lazygit/config.yml" "$HOME/Library/Application Support/lazygit/config.yml"
 copy "$mac/helix/hx" "$HOME/.local/bin/hx"
+copy "$shared/helix/prettier-local" "$HOME/.local/bin/prettier-local"
+copy "$shared/helix/helix-copy-path" "$HOME/.local/bin/helix-copy-path"
 for skill in "$shared"/claude/skills/*/; do
   skill="$(basename "$skill")"
   copy "$shared/claude/skills/$skill" "$HOME/.claude/skills/$skill"
