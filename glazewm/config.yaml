@@ -77,9 +77,6 @@ workspaces:
   - name: '7-obsidian'
     display_name: 'obsidian'
     keep_alive: true
-  - name: '8-docker'
-    display_name: 'docker'
-    keep_alive: true
   - name: '9-tabularis'
     display_name: 'tabularis'
     keep_alive: true
@@ -118,11 +115,6 @@ window_rules:
     match:
       - window_process: { regex: '(?i)^obsidian$' }
 
-  - commands: ['move --workspace 8-docker', 'focus --workspace 8-docker']
-    on: ['manage']
-    match:
-      - window_process: { regex: '(?i)^docker desktop$' }
-
   - commands: ['move --workspace 9-tabularis', 'focus --workspace 9-tabularis']
     on: ['manage']
     match:
@@ -136,7 +128,7 @@ window_rules:
   - commands: ['move --workspace 10-misc', 'focus --workspace 10-misc']
     on: ['manage']
     match:
-      - window_process: { not_regex: '(?i)^(tabularis|optimum|microsoft edge|claude|slack|obsidian|docker desktop|finder|system settings|activity monitor|preview|calculator|disk utility|app store|archive utility|keychain access|console|font book|image capture|screenshot|textedit|system information|zebar|raycast|usernotificationcenter|scshost|logi options\+|endpointconnect|endpoint security)$' }
+      - window_process: { not_regex: '(?i)^(tabularis|optimum|microsoft edge|claude|slack|obsidian|finder|system settings|activity monitor|preview|calculator|disk utility|app store|archive utility|keychain access|console|font book|image capture|screenshot|textedit|system information|zebar|raycast|usernotificationcenter|scshost|logi options\+|endpointconnect|endpoint security)$' }
 
 binding_modes:
   - name: 'resize'
@@ -168,8 +160,6 @@ keybindings:
     bindings: ['lwin+shift+m']
   - commands: ['focus --workspace 7-obsidian']
     bindings: ['lwin+shift+n']
-  - commands: ['focus --workspace 8-docker']
-    bindings: ['lwin+shift+c']
   - commands: ['focus --workspace 9-tabularis']
     bindings: ['lwin+shift+d']
   - commands: ['focus --workspace 10-misc']
@@ -192,8 +182,6 @@ keybindings:
     bindings: ['ctrl+shift+lwin+m']
   - commands: ['move --workspace 7-obsidian', 'focus --workspace 7-obsidian']
     bindings: ['ctrl+shift+lwin+n']
-  - commands: ['move --workspace 8-docker', 'focus --workspace 8-docker']
-    bindings: ['ctrl+shift+lwin+c']
   - commands: ['move --workspace 9-tabularis', 'focus --workspace 9-tabularis']
     bindings: ['ctrl+shift+lwin+d']
   - commands: ['move --workspace 10-misc', 'focus --workspace 10-misc']
