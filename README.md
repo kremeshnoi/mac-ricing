@@ -1,5 +1,5 @@
 # macOS ricing
-macOS rice: tiling WM, the active workspace in the menu bar, Ghostty, herdr and the shell from [dotfiles](https://github.com/kremeshnoi/dotfiles).
+macOS rice: tiling WM, the active workspace in the menu bar, herdr and the shell from [dotfiles](https://github.com/kremeshnoi/dotfiles).
 
 This repo is the `mac` submodule of dotfiles and belongs to the work Mac, where Nix is not allowed. `install.sh` sets it up with Homebrew for the packages and copies of the configs; run it again after a repo edit. The Mac at home is built by nix-darwin from dotfiles and reads nothing from here.
 
@@ -8,7 +8,6 @@ This repo is the `mac` submodule of dotfiles and belongs to the work Mac, where 
 |---|---|
 | [GlazeWM](https://github.com/glzr-io/glazewm) | tiling window manager, one workspace per app |
 | [SwiftBar](https://github.com/swiftbar/SwiftBar) | the active GlazeWM workspace in the menu bar |
-| [Ghostty](https://ghostty.org) | terminal, Option passed through as Alt |
 | [herdr](https://herdr.dev) | terminal workspace manager for AI agents |
 | [sqlit](https://github.com/Maxteabag/sqlit) | TUI for SQL databases, installed with `uv tool install` |
 
@@ -21,7 +20,6 @@ helix/hx                       hx wrapper that puts the managed language servers
 glazewm/config.yaml            GlazeWM — tiling WM, same setup as on Windows
 glazewm/kill-workspace.sh      quits every app on the focused workspace
 swiftbar/glazewm.sh            SwiftBar plugin showing the active GlazeWM workspace
-ghostty/config                 Ghostty — terminal
 herdr/space-colors/            work Mac only: plugin that tags each workspace with its team under ~/dev/teams/, and sidebar.toml that colours the sidebar by it
 ```
 
