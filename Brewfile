@@ -44,5 +44,4 @@ brew "phpantom-lsp"
 
 cask "glzr-io/tap/glazewm"
 cask "swiftbar"
-cask "ghostty"
 cask "font-jetbrains-mono-nerd-font"
