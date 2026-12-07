@@ -93,13 +93,6 @@ defaults write com.ameba.SwiftBar PluginDirectory "$HOME/.config/swiftbar"
 bat cache --build --source "$shared/bat" >/dev/null
 echo "ok      bat cache"
 
-copy "$mac/ghostty/config" "$HOME/.config/ghostty/config"
-ghostty_app="$HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty"
-if [ -f "$ghostty_app" ] && [ ! -L "$ghostty_app" ]; then
-  mv "$ghostty_app" "$ghostty_app.backup-$stamp"
-  echo "backup  $ghostty_app.backup-$stamp"
-fi
-
 uv tool install --quiet sqlit-tui --with psycopg2-binary
 echo "ok      sqlit"
 
