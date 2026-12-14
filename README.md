@@ -19,6 +19,8 @@ zsh/.zshrc                     zsh without home-manager: Homebrew, PATH and plug
 helix/hx                       hx wrapper that puts the managed language servers first in PATH
 glazewm/config.yaml            GlazeWM — tiling WM, same setup as on Windows
 glazewm/kill-workspace.sh      quits every app on the focused workspace
+glazewm/watchdog.py            restarts GlazeWM when macOS has disabled its keyboard event tap
+glazewm/watchdog.plist         launchd agent that runs it with /usr/bin/python3 at login
 swiftbar/glazewm.sh            SwiftBar plugin showing the active GlazeWM workspace
 herdr/space-colors/            work Mac only: plugin that tags each workspace with its team under ~/dev/teams/, and sidebar.toml that colours the sidebar by it
 ```
