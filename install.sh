@@ -87,6 +87,11 @@ generate "$HOME/.config/herdr/config.toml" "$shared/herdr/base.toml" "$shared/he
 
 copy "$mac/glazewm/config.yaml" "$HOME/.glzr/glazewm/config.yaml"
 copy "$mac/glazewm/kill-workspace.sh" "$HOME/.glzr/glazewm/kill-workspace.sh"
+copy "$mac/glazewm/watchdog.py" "$HOME/.glzr/glazewm/watchdog.py"
+copy "$mac/glazewm/watchdog.plist" "$HOME/Library/LaunchAgents/glazewm-watchdog.plist"
+launchctl bootout "gui/$(id -u)/glazewm-watchdog" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$HOME/Library/LaunchAgents/glazewm-watchdog.plist"
+echo "ok      glazewm-watchdog"
 copy "$mac/swiftbar/glazewm.sh" "$HOME/.config/swiftbar/glazewm.sh"
 defaults write com.ameba.SwiftBar PluginDirectory "$HOME/.config/swiftbar"
 
