@@ -135,3 +135,17 @@ for root in "$shared/herdr/workspace-tabs" "$mac/herdr/space-colors"; do
     echo "link    herdr plugin $id -> $root"
   fi
 done
+
+helix_sessions="$(version helix-sessions)"
+current="$(jq -r '.[] | select(.plugin_id == "kremeshnoi.helix-sessions") | "\(.source.kind) \(.version)"' "$plugins_json" 2>/dev/null || true)"
+if [ "$current" = "github $helix_sessions" ]; then
+  echo "ok      herdr plugin kremeshnoi.helix-sessions $helix_sessions"
+elif ! command -v cargo >/dev/null; then
+  echo "warning: herdr plugin kremeshnoi.helix-sessions needs cargo to build, install Rust with rustup" >&2
+else
+  if [ -n "$current" ]; then
+    herdr plugin uninstall kremeshnoi.helix-sessions >/dev/null 2>&1
+  fi
+  herdr plugin install kremeshnoi/herdr-helix-sessions --ref "v$helix_sessions" --yes >/dev/null 2>&1
+  echo "install herdr plugin kremeshnoi.helix-sessions $helix_sessions"
+fi
